@@ -1,0 +1,46 @@
+# Perceptual Audio · course videos (English)
+
+Videos of the course Perceptual Audio (MPSD, Universidad de Caldas). The course platform plays them; the voiced version uses the teacher's voice generated with AI.
+
+- `AP-E01.mp4`
+- `AP-E01_voice.mp4`
+- `AP-E02.mp4`
+- `AP-E02_voice.mp4`
+- `AP-E03.mp4`
+- `AP-E03_voice.mp4`
+- `AP-E04.mp4`
+- `AP-E04_voice.mp4`
+- `AP-E05.mp4`
+- `AP-E05_voice.mp4`
+- `AP-E06.mp4`
+- `AP-E06_voice.mp4`
+- `AP-E07.mp4`
+- `AP-E07_voice.mp4`
+- `AP-E08.mp4`
+- `AP-E08_voice.mp4`
+- `AP-E09.mp4`
+- `AP-E09_voice.mp4`
+- `AP-E10.mp4`
+- `AP-E10_voice.mp4`
+- `AP-E11.mp4`
+- `AP-E11_voice.mp4`
+- `AP-E12.mp4`
+- `AP-E12_voice.mp4`
+- `AP-E13.mp4`
+- `AP-E13_voice.mp4`
+- `AP-E14.mp4`
+- `AP-E14_voice.mp4`
+- `AP-E15.mp4`
+- `AP-E15_voice.mp4`
+- `AP-E16.mp4`
+- `AP-E16_voice.mp4`
+- `AP-E17.mp4`
+- `AP-E17_voice.mp4`
+- `AP-E18.mp4`
+- `AP-E18_voice.mp4`
+- `AP-E19.mp4`
+- `AP-E19_voice.mp4`
+- `AP-E20.mp4`
+- `AP-E20_voice.mp4`
+- `AP-E21.mp4`
+- `AP-E21_voice.mp4`

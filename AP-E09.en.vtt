@@ -1,0 +1,111 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:06.400
+AP-E09 · Sampling and aliasing
+
+2
+00:00:07.600 --> 00:00:09.970
+Use headphones. Moderate volume.
+
+3
+00:00:12.600 --> 00:00:16.830
+With few frames per second,
+fast motion looks wrong.
+
+4
+00:00:16.980 --> 00:00:19.491
+The same happens with sound.
+
+5
+00:00:21.391 --> 00:00:25.491
+Sampling is measuring the
+sound many times per second.
+
+6
+00:00:25.641 --> 00:00:29.324
+Only frequencies up to
+half the sample rate
+
+7
+00:00:29.474 --> 00:00:33.574
+are captured: at 48 kHz, up to 24 kHz;
+
+8
+00:00:33.724 --> 00:00:38.241
+at 8 kHz, up to 4 kHz, like a telephone.
+
+9
+00:00:39.641 --> 00:00:45.407
+Level 1: the mix at 48
+kHz (A) and at 6 kHz (B).
+
+10
+00:01:05.157 --> 00:01:08.424
+Level 4: 48 kHz against 16 kHz.
+
+11
+00:01:28.174 --> 00:01:33.107
+Level 9: bright cymbals,
+at 48 kHz and at 22 kHz.
+
+12
+00:01:52.857 --> 00:01:59.041
+The first things to go: the shimmer
+of the cymbals, the esses, the air.
+
+13
+00:02:00.941 --> 00:02:05.457
+Aliasing: whatever exceeds half
+folds back as a false tone.
+
+14
+00:02:05.607 --> 00:02:10.541
+At 8 kHz, a 5 kHz tone appears at 3 kHz.
+
+15
+00:02:10.691 --> 00:02:14.791
+In a rising sweep,
+the false tone goes down.
+
+16
+00:02:15.591 --> 00:02:21.774
+Level 5: a rising sweep, with an
+anti-alias filter (A) and without it (B).
+
+17
+00:02:33.024 --> 00:02:36.707
+Without highs, the
+sound is dull but clean.
+
+18
+00:02:36.857 --> 00:02:42.207
+With aliasing, metallic tones appear
+that do not belong to the harmony.
+
+19
+00:02:43.007 --> 00:02:47.524
+Level 8: the mix at 8 kHz,
+filtered and unfiltered.
+
+20
+00:03:05.374 --> 00:03:11.141
+In the room: 48 kHz against
+6, 8, 11, 16 and 22 kHz;
+
+21
+00:03:11.291 --> 00:03:14.141
+with and without an anti-alias filter.
+
+22
+00:03:14.291 --> 00:03:17.974
+The boss: tell the sample rate among four.
+
+23
+00:03:19.874 --> 00:03:26.474
+In the studio: recognise a badly converted
+file or an old sample before using it.
+
+24
+00:03:28.574 --> 00:03:31.841
+Perceptual Audio · Oído Crítico, room s31.

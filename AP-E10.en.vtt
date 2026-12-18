@@ -1,0 +1,120 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:06.400
+AP-E10 · Bits,
+quantisation noise and dither
+
+2
+00:00:07.600 --> 00:00:09.970
+Use headphones. Moderate volume.
+
+3
+00:00:12.600 --> 00:00:16.700
+How many steps of loudness
+can the system write?
+
+4
+00:00:16.850 --> 00:00:19.700
+That is what bits are about.
+
+5
+00:00:21.600 --> 00:00:27.367
+Each bit doubles the steps and
+lowers the noise by about 6 dB.
+
+6
+00:00:27.517 --> 00:00:32.450
+16 bits: about 96 dB between
+the loudest and the noise.
+
+7
+00:00:32.600 --> 00:00:35.033
+8 bits: about 48 dB.
+
+8
+00:00:36.433 --> 00:00:40.533
+Level 1: 16 bits (A) against 3 bits (B).
+
+9
+00:01:00.283 --> 00:01:02.717
+Level 4: now 6 bits.
+
+10
+00:01:22.467 --> 00:01:27.817
+Level 5: an amplified reverb
+tail, at 16 and at 8 bits.
+
+11
+00:01:45.967 --> 00:01:52.567
+With few bits the noise is not constant:
+it appears and moves with the music.
+
+12
+00:01:52.717 --> 00:01:56.817
+It is heard best where
+the music dies away.
+
+13
+00:01:58.717 --> 00:02:02.817
+Dither: a very soft noise
+added before reducing bits.
+
+14
+00:02:02.967 --> 00:02:06.650
+It trades a distortion
+that follows the signal
+
+15
+00:02:06.800 --> 00:02:10.483
+for a constant hiss,
+and the detail survives.
+
+16
+00:02:11.283 --> 00:02:16.633
+Level 6: piano at 6 bits,
+truncated (A) and with dither (B).
+
+17
+00:02:35.283 --> 00:02:40.633
+Ask: does the noise follow the
+note or is it always there?
+
+18
+00:02:40.783 --> 00:02:44.050
+If it follows it, it is quantisation.
+
+19
+00:02:44.200 --> 00:02:47.467
+If it is constant, it is hiss.
+
+20
+00:02:48.267 --> 00:02:53.200
+Level 8: the clean take and
+with each kind of noise.
+
+21
+00:03:11.850 --> 00:03:18.867
+In the room: 16 bits against 3, 4, 5,
+6 and 8; amplified tails and fades;
+
+22
+00:03:19.017 --> 00:03:20.943
+truncation against dither.
+
+23
+00:03:21.093 --> 00:03:24.359
+The boss: tell the bits among four.
+
+24
+00:03:26.259 --> 00:03:31.193
+In the studio: record at 24
+bits and, if the delivery
+
+25
+00:03:31.343 --> 00:03:35.443
+is 16, apply dither only once, at the end.
+
+26
+00:03:37.543 --> 00:03:40.809
+Perceptual Audio · Oído Crítico, room s32.
